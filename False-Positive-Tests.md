@@ -1,0 +1,3 @@
+My plan is to pass 6 images (or however many I need to get to 100 colonies) through libcolonyfind and draw a circle with a radius of 1 mm on each of the colonies. I'll probably disable the min x limit because it doesn't really change anything related to false positives. There is a worst-case error of 0.5 mm (Will check that please) from the motors, so 1 mm should be pessimistic enough. 
+
+Like previous tests, if the 1 mm circle encapsulates anything besides just colony mass, the prediction will be counted as a false positive and an inaccurate coord. This testing will satisfy testing for spec 1.2.3: "Estimated coordinates of target colonies that are sent to the motor control software must be accurate within 0.50 mm." 
