@@ -5,7 +5,7 @@ Welcome to the libcolonyfind wiki!
 
 > Provides ColonyFinder Class
 
-[constants.py](https://msudesigncpr.github.io/libcolonyfind/libcolonyfind/constants.html)
+[Constants Docs](https://msudesigncpr.github.io/libcolonyfind/libcolonyfind/constants.html)
 
 [OpenCFU Reference Paper](https://github.com/msudesigncpr/datasheets/blob/tonic/openCFU_reference.pdf)
 
