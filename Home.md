@@ -13,5 +13,5 @@ Welcome to the libcolonyfind wiki!
 
 
 # Tests
-[Spec 1.3.1 and 1.3.2](https://github.com/msudesigncpr/libcolonyfind/wiki/Spec-1.3.1-and-1.3.2-Tests)
-[Spec 1.2.3](https://github.com/msudesigncpr/libcolonyfind/wiki/False-Positive-Tests)
+- [Spec 1.3.1 and 1.3.2](https://github.com/msudesigncpr/libcolonyfind/wiki/Spec-1.3.1-and-1.3.2-Tests)
+- [Spec 1.2.3](https://github.com/msudesigncpr/libcolonyfind/wiki/False-Positive-Tests)
