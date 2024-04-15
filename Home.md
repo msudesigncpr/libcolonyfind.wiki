@@ -3,8 +3,6 @@ Welcome to the libcolonyfind wiki!
 # Docs 
 [ColonyFinder Docs](https://msudesigncpr.github.io/libcolonyfind/libcolonyfind/colony_finder.html)
 
-> Provides ColonyFinder Class
-
 [Constants Docs](https://msudesigncpr.github.io/libcolonyfind/libcolonyfind/constants.html)
 
 [OpenCFU Reference Paper](https://github.com/msudesigncpr/datasheets/blob/tonic/openCFU_reference.pdf)
